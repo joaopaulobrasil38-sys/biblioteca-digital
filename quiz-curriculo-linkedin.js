@@ -1,32 +1,32 @@
 (() => {
 'use strict';
 const QUESTIONS = [
- {label:'01 · Currículo',title:'Como está seu currículo hoje?',help:'Pense no material que você já tem — ou no que ainda precisa começar.',image:'/assets/curriculo-quiz-01.svg',alt:'Documento de currículo com linhas e marcações',options:[
+ {label:'01 · Currículo',title:'Como está seu currículo hoje?',help:'Pense no material que você já tem — ou no que ainda precisa começar.',image:'https://images.unsplash.com/photo-1548094990-c16ca90f1f0d?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000',alt:'Documento de currículo com linhas e marcações',options:[
   ['Ainda não comecei. Preciso entender por onde começar.','curriculo'],
   ['Tenho uma versão, mas está desorganizada ou desatualizada.','curriculo'],
   ['Já tenho um currículo e quero melhorar a apresentação.','curriculo']
  ]},
- {label:'02 · Experiências',title:'O que você já consegue apresentar?',help:'Projetos, cursos e atividades também podem demonstrar habilidades, desde que sejam descritos com honestidade.',image:'/assets/curriculo-quiz-02.svg',alt:'Pasta com certificados e registros de projetos',options:[
+ {label:'02 · Experiências',title:'O que você já consegue apresentar?',help:'Projetos, cursos e atividades também podem demonstrar habilidades, desde que sejam descritos com honestidade.',image:'https://images.unsplash.com/photo-1675453987881-003500b1d65e?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000',alt:'Pasta com certificados e registros de projetos',options:[
   ['Tenho cursos, projetos escolares ou atividades para organizar.','experiencias'],
   ['Tenho experiências de trabalho, estágio ou voluntariado.','experiencias'],
   ['Ainda não sei como transformar minhas atividades em exemplos.','experiencias']
  ]},
- {label:'03 · Habilidades',title:'Quais habilidades você gostaria de destacar?',help:'Escolha o que melhor representa o ponto que deseja desenvolver.',image:'/assets/curriculo-quiz-03.svg',alt:'Peças conectadas representando habilidades',options:[
+ {label:'03 · Habilidades',title:'Quais habilidades você gostaria de destacar?',help:'Escolha o que melhor representa o ponto que deseja desenvolver.',image:'https://images.unsplash.com/photo-1758876022473-d3d8513f15d3?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000',alt:'Peças conectadas representando habilidades',options:[
   ['Comunicação, colaboração e organização.','habilidades'],
   ['Ferramentas digitais e conhecimentos técnicos.','habilidades'],
   ['Quero identificar minhas habilidades com exemplos reais.','habilidades']
  ]},
- {label:'04 · Apresentação',title:'Como está sua apresentação profissional online?',help:'Não é necessário ter perfil em redes profissionais para começar a organizar seu currículo.',image:'/assets/curriculo-quiz-04.svg',alt:'Cartão de perfil profissional com conexões',options:[
+ {label:'04 · Apresentação',title:'Como está sua apresentação profissional online?',help:'Não é necessário ter perfil em redes profissionais para começar a organizar seu currículo.',image:'https://images.unsplash.com/photo-1746014600751-831d8d49efaa?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000',alt:'Cartão de perfil profissional com conexões',options:[
   ['Tenho perfil e quero revisar as informações.','perfil'],
   ['Ainda não tenho perfil e quero entender como funciona.','perfil'],
   ['Tenho menos de 16 anos; vou focar no currículo e em alternativas adequadas à minha idade.','perfil']
  ]},
- {label:'05 · Objetivo',title:'Qual é seu próximo objetivo?',help:'Ter um objetivo claro ajuda a escolher quais informações destacar.',image:'/assets/curriculo-quiz-05.svg',alt:'Lupa examinando um cartão de oportunidade',options:[
+ {label:'05 · Objetivo',title:'Qual é seu próximo objetivo?',help:'Ter um objetivo claro ajuda a escolher quais informações destacar.',image:'https://images.unsplash.com/photo-1762341122735-d6ae18da4c01?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000',alt:'Lupa examinando um cartão de oportunidade',options:[
   ['Encontrar uma oportunidade de aprendizagem ou estágio.','oportunidades'],
   ['Buscar uma vaga inicial em uma área que me interessa.','oportunidades'],
   ['Entender melhor as áreas e os tipos de oportunidade disponíveis.','oportunidades']
  ]},
- {label:'06 · Segurança',title:'O que você costuma verificar antes de responder a uma vaga?',help:'Uma busca cuidadosa também faz parte da preparação profissional.',image:'/assets/curriculo-quiz-06.svg',alt:'Escudo e cadeado que representam privacidade e segurança',options:[
+ {label:'06 · Segurança',title:'O que você costuma verificar antes de responder a uma vaga?',help:'Uma busca cuidadosa também faz parte da preparação profissional.',image:'https://images.unsplash.com/photo-1774898989484-0b9becf69efb?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=3000',alt:'Escudo e cadeado que representam privacidade e segurança',options:[
   ['Confiro a empresa, a descrição e os canais oficiais.','seguranca'],
   ['Ainda tenho dúvidas sobre sinais de alerta e pedidos suspeitos.','seguranca'],
   ['Quero aprender a proteger meus dados durante a busca.','seguranca']
