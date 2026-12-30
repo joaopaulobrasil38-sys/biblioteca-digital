@@ -51,7 +51,7 @@ window.DIGITAL_PRODUCTS = [{
         id: 'investir-a-partir-de-50',
         title: 'Investir a partir de R$ 50',
         category: 'Educação Financeira para Jovens',
-        year: 2026,
+        year: 2027,
         author: 'Biblioteca Digital',
         subject: 'Educação financeira introdutória e conceitos básicos de investimento',
         isbn: '',
@@ -67,7 +67,8 @@ window.DIGITAL_PRODUCTS = [{
         description: 'E-book introdutório sobre como começar a aprender a investir a partir de R$ 50, conhecer conceitos básicos do mercado financeiro e entender os primeiros passos do planejamento financeiro.',
         highlights: ['Introdução aos conceitos básicos de investimento', 'Conteúdo voltado a quem está começando', 'Primeiros passos para organizar o planejamento financeiro'],
         price: 'R$ 19,90',
-        coverAlt: 'Capa do e-book Investir a partir de R$ 50',
+        cover: 'assets/investir-a-partir-de-50-cover.svg',
+        coverAlt: 'Capa do e-book Investir a partir de R$ 50, edição 2027',
         quizUrl: 'https://investir-a-partir-de-50-quiz.vercel.app',
         active: true,
         visible: true
