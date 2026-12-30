@@ -72,7 +72,7 @@
         const saved=favorites().includes(idOf(p));
         const save=make('button','save-product',saved?'★':'☆');save.type='button';save.setAttribute('aria-label',saved?'Remover da minha estante':'Salvar na minha estante');save.setAttribute('aria-pressed',String(saved));save.addEventListener('click',()=>toggleFavorite(p));article.append(save);
         const cover=make('div','product-cover');
-        if(p.cover){const img=document.createElement('img');img.src=p.cover;img.alt=p.coverAlt||`Capa de ${p.title}`;img.loading='lazy';img.decoding='async';cover.append(img);}else{const f=make('div','product-cover-fallback');f.append(make('strong','',p.title),make('span','',p.category||'E-BOOK DIGITAL'));cover.append(f);}
+        const showCoverFallback=()=>{cover.replaceChildren();const f=make('div','product-cover-fallback');f.append(make('strong','',p.title),make('span','',p.category||'E-BOOK DIGITAL'));cover.append(f);};if(p.cover){const img=document.createElement('img');img.src=p.cover;img.alt=p.coverAlt||`Capa de ${p.title}`;img.loading='lazy';img.decoding='async';img.addEventListener('error',showCoverFallback,{once:true});cover.append(img);}else{showCoverFallback();}
         const body=make('div','product-body'),meta=make('div','product-meta');
         const statusClass=p.status==='archived'?'edition archived':'edition current';meta.append(make('span','pill',p.category||'Digital'),make('span',statusClass,p.badge||(p.status==='archived'?'Edição anterior':'Material digital')));
         body.append(meta,make('h3','',p.title),make('p','',p.description||'Material digital para apoiar seu aprendizado.'));
