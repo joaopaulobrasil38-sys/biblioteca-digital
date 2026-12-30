@@ -67,7 +67,7 @@ window.DIGITAL_PRODUCTS = [{
         description: 'E-book introdutório sobre como começar a aprender a investir a partir de R$ 50, conhecer conceitos básicos do mercado financeiro e entender os primeiros passos do planejamento financeiro.',
         highlights: ['Introdução aos conceitos básicos de investimento', 'Conteúdo voltado a quem está começando', 'Primeiros passos para organizar o planejamento financeiro'],
         price: 'R$ 19,90',
-        cover: 'assets/investir-a-partir-de-50-cover-2027.jpg',
+        cover: 'assets/investir-a-partir-de-50-cover-2027.webp.jpg',
         coverAlt: 'Capa do e-book Investir a Partir De R$50, edição 2027',
         quizUrl: 'https://investir-a-partir-de-50-quiz.vercel.app',
         active: true,
